@@ -10,180 +10,245 @@
 </head>
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <a href="#home" class="logo">Vishal<span>.</span></a>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">VP<span>.</span></a>
 
-        <nav>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+        <nav class="nav-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#certifications">Achievements</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <!-- Home -->
-    <section id="home" class="home">
-        <div class="home-content">
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
             <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
             <h1>Hi, I'm <span>Vishal Pasumarthi</span></h1>
-            <h2>Aspiring Software Developer</h2>
-            <p>
-                Computer Science student at VIT-AP University.
-                Passionate about programming, software development
-                and learning new technologies.
-            </p>
-            <a href="#projects" class="btn">Explore My Work</a>
-        </div>
-    </section>
 
-    <!-- About -->
-    <section id="about" class="section">
-        <h2 class="heading">About <span>Me</span></h2>
+            <h2>Computer Science Student & Aspiring Software Developer</h2>
 
-        <div class="about-content">
-            <p>
-                I am Vishal Pasumarthi, pursuing B.Tech in Computer
-                Science and Engineering at VIT-AP University.
+            <p class="description">
                 I enjoy solving problems, developing applications
-                and exploring new technologies.
+                and exploring new technologies that turn ideas
+                into practical solutions.
             </p>
 
-            <div class="education">
-                <h3>Education</h3>
-                <h4>VIT-AP University</h4>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work ↗</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-design">
+            <div class="circle">
+                <h1>V<span>.</span>P</h1>
+            </div>
+            <p>BUILD • LEARN • IMPROVE</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <p class="section-label">01 / ABOUT ME</p>
+        <h2 class="section-title">A Little About <span>Me</span></h2>
+
+        <div class="about-grid">
+            <div class="about-card">
+                <h3>Who Am I?</h3>
+                <p>
+                    I am Vishal Pasumarthi, pursuing B.Tech in
+                    Computer Science and Engineering at VIT-AP
+                    University.
+                </p>
+                <p>
+                    I enjoy solving problems, developing applications
+                    and exploring new technologies. I am passionate
+                    about improving my technical skills and building
+                    useful software applications.
+                </p>
+            </div>
+
+            <div class="about-card education">
+                <p class="section-label">EDUCATION</p>
+                <h3>VIT-AP University</h3>
                 <p>B.Tech – Computer Science and Engineering</p>
-                <p>CGPA: 8.84 / 10.00</p>
+                <div class="cgpa">
+                    <span>CGPA</span>
+                    <strong>8.84 <small>/ 10.00</small></strong>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section">
-        <h2 class="heading">My <span>Skills</span></h2>
+    <!-- SKILLS -->
+    <section id="skills" class="section dark-section">
+        <p class="section-label">02 / MY TOOLKIT</p>
+        <h2 class="section-title">Skills & <span>Technologies</span></h2>
 
-        <div class="card-container">
-            <div class="card">
+        <div class="skills-grid">
+
+            <div class="skill-card">
                 <h3>Programming Languages</h3>
-                <p>Java</p>
-                <p>Python</p>
-                <p>C</p>
-                <p>SQL</p>
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>SQL</span>
+                </div>
             </div>
 
-            <div class="card">
+            <div class="skill-card">
                 <h3>Core Computer Science</h3>
-                <p>Data Structures & Algorithms</p>
-                <p>Object-Oriented Programming</p>
-                <p>Database Management Systems</p>
+                <div class="tags">
+                    <span>Data Structures & Algorithms</span>
+                    <span>OOP</span>
+                    <span>DBMS</span>
+                </div>
             </div>
 
-            <div class="card">
+            <div class="skill-card">
                 <h3>Technologies</h3>
-                <p>REST APIs</p>
-                <p>LLMs</p>
-                <p>HTML, CSS, JavaScript</p>
+                <div class="tags">
+                    <span>REST APIs</span>
+                    <span>LLMs</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
             </div>
 
-            <div class="card">
-                <h3>Tools</h3>
-                <p>Git & GitHub</p>
-                <p>VS Code</p>
-                <p>MySQL</p>
+            <div class="skill-card">
+                <h3>Development Tools</h3>
+                <div class="tags">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>MySQL</span>
+                </div>
             </div>
+
         </div>
     </section>
 
-    <!-- Projects -->
+    <!-- PROJECTS -->
     <section id="projects" class="section">
-        <h2 class="heading">My <span>Projects</span></h2>
+        <p class="section-label">03 / MY WORK</p>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
 
-        <div class="card-container">
+        <div class="projects-grid">
 
-            <div class="card project-card">
+            <div class="project-card">
+                <span class="project-number">01</span>
                 <h3>Student Management System</h3>
-                <p class="tech">Java | MySQL</p>
+                <p class="tech">JAVA | MYSQL</p>
                 <p>
-                    Developed a student management system using
-                    Java and MySQL with CRUD operations and
-                    relational database management.
+                    Developed a student management system using Java
+                    and MySQL with CRUD operations and relational
+                    database management.
                 </p>
             </div>
 
-            <div class="card project-card">
+            <div class="project-card">
+                <span class="project-number">02</span>
                 <h3>Pose Detection System</h3>
-                <p class="tech">Python | OpenCV | MediaPipe</p>
+                <p class="tech">PYTHON | OPENCV | MEDIAPIPE</p>
                 <p>
-                    Developed a real-time human pose detection
-                    system to detect and track body key points
-                    using computer vision.
+                    Developed a real-time human pose detection system
+                    to detect and track body key points using
+                    computer vision.
                 </p>
             </div>
 
-            <div class="card project-card">
+            <div class="project-card">
+                <span class="project-number">03</span>
                 <h3>Stock Market Brokerage Website</h3>
-                <p class="tech">HTML | CSS | JavaScript</p>
+                <p class="tech">HTML | CSS | JAVASCRIPT</p>
                 <p>
-                    Developed a responsive front-end website
-                    for stock browsing and portfolio management
-                    with an interactive user interface.
+                    Developed a responsive front-end website for
+                    stock browsing and portfolio management with
+                    an interactive user interface.
                 </p>
             </div>
 
         </div>
     </section>
 
-    <!-- Certifications -->
-    <section id="certifications" class="section">
-        <h2 class="heading">Certifications & <span>Activities</span></h2>
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section dark-section">
+        <p class="section-label">04 / ACHIEVEMENTS</p>
+        <h2 class="section-title">Certifications & <span>Activities</span></h2>
 
-        <div class="card-container">
-            <div class="card">
-                <h3>Certifications</h3>
-                <p>Google Associate Cloud Engineer</p>
-                <p>AI & ML Workshop – BITS Pilani, Hyderabad</p>
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Google Associate Cloud Engineer</h3>
+                <p>Google Cloud Certification</p>
             </div>
 
-            <div class="card">
-                <h3>Activities</h3>
-                <p>Member – CodeCrux, VIT-AP University</p>
+            <div class="skill-card">
+                <h3>AI & ML Workshop</h3>
+                <p>BITS Pilani, Hyderabad Campus</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CodeCrux</h3>
+                <p>
+                    Member – Competitive Programming Club,
+                    VIT-AP University.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Coding Activities</h3>
                 <p>Participated in coding contests and technical activities.</p>
             </div>
+
         </div>
     </section>
 
-   
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <p class="section-label">05 / GET IN TOUCH</p>
+        <h2 class="section-title">Let's <span>Connect</span></h2>
 
-<!-- Contact -->
-<section id="contact" class="section">
-    <h2 class="heading">Contact <span>Me</span></h2>
+        <div class="contact-card">
+            <h3>Have a question or opportunity?</h3>
+            <p>Feel free to connect with me.</p>
 
-    <div class="contact-content">
-        <p>Email: vishalpasumarthi1127@gmail.com</p>
-        <p>Phone: +91 8688038993</p>
+            <p class="contact-detail">
+                Email: vishalpasumarthi1127@gmail.com
+            </p>
 
-        <div class="social-links">
+            <p class="contact-detail">
+                Phone: +91 8688038993
+            </p>
 
-            <a href="https://www.linkedin.com/in/vishal-pasumarthi-a83b00329/"
-               target="_blank">
-               LinkedIn
-            </a>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/vishal-pasumarthi-a83b00329/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
 
-            <a href="https://leetcode.com/u/vishal_pasumarthi/"
-               target="_blank">
-               LeetCode
-            </a>
-
+                <a href="https://leetcode.com/u/vishal_pasumarthi/"
+                   target="_blank" rel="noopener noreferrer">
+                    LeetCode ↗
+                </a>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-
-
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Vishal Pasumarthi | All Rights Reserved.</p>
+        <p>© <span id="year"></span> Vishal Pasumarthi. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
     </footer>
 
     <script src="script.js"></script>
