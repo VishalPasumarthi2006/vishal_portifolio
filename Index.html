@@ -1,47 +1,185 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishal | Portfolio</title>
+    <title>Vishal Pasumarthi | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h2>Vishal</h2>
+        <a href="#home" class="logo">Vishal<span>.</span></a>
+
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <section id="home">
-        <h1>Hello, I'm Vishal 👋</h1>
-        <h2>Aspiring Software Developer</h2>
-        <p>Welcome to my personal portfolio website.</p>
-        <a href="#about" class="btn">Know More</a>
+    <!-- Home -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <p class="intro">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Vishal Pasumarthi</span></h1>
+            <h2>Aspiring Software Developer</h2>
+            <p>
+                Computer Science student at VIT-AP University.
+                Passionate about programming, software development
+                and learning new technologies.
+            </p>
+            <a href="#projects" class="btn">Explore My Work</a>
+        </div>
     </section>
 
-    <section id="about">
-        <h1>About Me</h1>
-        <p>I am a student at VIT-AP University.
-        I am interested in programming, web development
-        and learning new technologies.</p>
+    <!-- About -->
+    <section id="about" class="section">
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                I am Vishal Pasumarthi, pursuing B.Tech in Computer
+                Science and Engineering at VIT-AP University.
+                I enjoy solving problems, developing applications
+                and exploring new technologies.
+            </p>
+
+            <div class="education">
+                <h3>Education</h3>
+                <h4>VIT-AP University</h4>
+                <p>B.Tech – Computer Science and Engineering</p>
+                <p>CGPA: 8.84 / 10.00</p>
+            </div>
+        </div>
     </section>
 
-    <section id="contact">
-        <h1>Contact Me</h1>
-        <p>Email: your-email@example.com</p>
-        <p>GitHub: Your GitHub Profile</p>
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Programming Languages</h3>
+                <p>Java</p>
+                <p>Python</p>
+                <p>C</p>
+                <p>SQL</p>
+            </div>
+
+            <div class="card">
+                <h3>Core Computer Science</h3>
+                <p>Data Structures & Algorithms</p>
+                <p>Object-Oriented Programming</p>
+                <p>Database Management Systems</p>
+            </div>
+
+            <div class="card">
+                <h3>Technologies</h3>
+                <p>REST APIs</p>
+                <p>LLMs</p>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                <p>Git & GitHub</p>
+                <p>VS Code</p>
+                <p>MySQL</p>
+            </div>
+        </div>
     </section>
 
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="card-container">
+
+            <div class="card project-card">
+                <h3>Student Management System</h3>
+                <p class="tech">Java | MySQL</p>
+                <p>
+                    Developed a student management system using
+                    Java and MySQL with CRUD operations and
+                    relational database management.
+                </p>
+            </div>
+
+            <div class="card project-card">
+                <h3>Pose Detection System</h3>
+                <p class="tech">Python | OpenCV | MediaPipe</p>
+                <p>
+                    Developed a real-time human pose detection
+                    system to detect and track body key points
+                    using computer vision.
+                </p>
+            </div>
+
+            <div class="card project-card">
+                <h3>Stock Market Brokerage Website</h3>
+                <p class="tech">HTML | CSS | JavaScript</p>
+                <p>
+                    Developed a responsive front-end website
+                    for stock browsing and portfolio management
+                    with an interactive user interface.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+        <h2 class="heading">Certifications & <span>Activities</span></h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Certifications</h3>
+                <p>Google Associate Cloud Engineer</p>
+                <p>AI & ML Workshop – BITS Pilani, Hyderabad</p>
+            </div>
+
+            <div class="card">
+                <h3>Activities</h3>
+                <p>Member – CodeCrux, VIT-AP University</p>
+                <p>Participated in coding contests and technical activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-content">
+            <p>Email: vishalpasumarthi1127@gmail.com</p>
+            <p>Phone: +91 8688038993</p>
+
+            <div class="social-links">
+                <a href="https://github.com/YOUR_USERNAME"
+                   target="_blank">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME"
+                   target="_blank">LinkedIn</a>
+
+                <a href="https://leetcode.com/YOUR_USERNAME"
+                   target="_blank">LeetCode</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Vishal. All Rights Reserved.</p>
+        <p>© 2026 Vishal Pasumarthi | All Rights Reserved.</p>
     </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
+
