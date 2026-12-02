@@ -1,7 +1,5 @@
 
-
 // Mobile navigation menu
-
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -16,7 +14,6 @@ menuToggle.addEventListener("click", function () {
 });
 
 // Close menu after clicking a navigation link
-
 document.querySelectorAll(".nav-links a").forEach(function (link) {
     link.addEventListener("click", function () {
         navLinks.classList.remove("active");
@@ -25,9 +22,6 @@ document.querySelectorAll(".nav-links a").forEach(function (link) {
 });
 
 // Automatically update footer year
+document.getElementById("year").textContent = new Date().getFullYear();
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-console.log("Welcome to Vishal's Portfolio!");
-
+console.log("Welcome to Vishal's Colorful Portfolio!");
